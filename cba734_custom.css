@@ -1,0 +1,794 @@
+/* FICHIER CSS ALPHA*/
+
+
+@import url("90201e_commonstruct1.css");/*ne pas enlever cette ligne qui permet l'evolution des css personnalisés*/
+
+
+
+
+
+/* Données CSS principales de la page Alpha (body) */ 
+
+
+
+
+
+body    {margin:0px;font-family: Verdana, Helvetica, Arial, sans-serif; font-size:13px; background:#000000 url(images/Zed_Art-Digital_01183.jpg)no-repeat center center; background-attachment: fixed;}
+
+
+h1      { color: #3366CC; font-size: 20px; }
+
+
+h2      { color: #3366CC; font-size: 15px; }
+
+
+h3      { color: #3366CC; font-size: 12px; }
+
+
+a 	{ text-decoration:underline;color:#3366CC ; font-size:110%;background:#000; } 
+
+
+a:hover {color:#fff;text-decoration:none;background: transparent url(electricite004.gif) no-repeat center center;}
+
+
+legend  { color:#5675A4; padding-left:5px !important; padding-right:5px !important;}
+
+
+li      { list-style-type:none; }
+
+
+img     { border:0px; }
+
+
+input   { border:solid 1px #3366CC; font-size:100%; background:#000000; color:#3366CC; } 
+
+
+hr   {margin: 0; color: #3366CC; width: 70% !important; text-align: center; height: 1px; border-style: dashed;}
+
+
+
+
+
+/* Données CSS de structure de la page Alpha */
+
+
+
+
+
+/* Stuctures double colonnes */
+
+
+
+
+
+#main1 { text-align: left; margin: 0px auto 50px auto; }
+
+
+#main1 #rightnav   { padding:10px !important; width:210px !important;background-image:url(fondart.jpg);border:1px solid blue; }
+
+
+#main1 #leftnav    { padding:10px; width:210px;background-image:url(fondart.jpg);border:1px solid blue;  }
+
+
+#main1 #content    { padding:20px; border-left:1px solid blue; border-right:1px solid blue;}
+
+
+#main1 h2          { margin:0px 0px 10px 0px; padding:0px; font-size:130%; }
+
+
+
+
+
+/* Structures global */
+
+
+
+
+
+#MainTab { margin:0px; width:100% !important;padding:20px !important; }
+
+
+#MainTab td { vertical-align:top; }
+
+
+
+
+
+/* Données CSS de haut de page Alpha (top) */
+
+
+
+
+
+#top    { padding:0px; border: 1px solid blue; background:url(entete.png) repeat-x scroll top left;}
+
+
+#top h1 { padding:0px; margin:0px;color:black; }
+
+
+
+
+
+.topLien{text-decoration:none;}
+
+
+.topLien:hover {text-decoration:none;}
+
+
+
+
+
+ #postit {
+
+
+position: absolute;
+
+
+top: 140px; /* position du en partant du haut */
+
+
+left: 550px; /* position en partant de la gauche */
+
+
+z-index: 300;
+
+
+width: 273px; /* taille */
+
+
+height: 222px; /* hauteur */
+
+
+background:#000 no-repeat center center;
+
+
+font-family: comic sans ms; /* font de police */
+
+
+font-size: 16px; /* taille de police */
+
+
+font-weight: normal; /* enrichissement de police (gras) */
+
+
+color: blue; /* couleur de police */
+
+
+font-style: italic; /* style de police */
+
+
+text-align: left; /* alignement de police */
+
+
+line-height:20px; 
+
+
+margin: 0;
+
+
+padding: 0;
+
+
+display:none;
+
+
+
+
+
+}
+
+
+
+
+
+#postit p {display:none;
+
+
+padding:0 10px 0 10px !important;
+
+
+padding:10px 10px 0 10px;
+
+
+}
+
+
+
+
+
+/* Données CSS de bas de page Alpha (bottom) */
+
+
+
+
+
+#footer   { clear:both; border: 1px solid blue;background-image:url(30.png)  }
+
+
+#footer p { margin:0px; padding: 10px; background:#000; }
+
+
+
+
+
+.basLien 	    { }
+
+
+.basLien:hover { }
+
+
+
+
+
+.cleaner {clear:both;}
+
+
+
+
+
+/* Données CSS de modules de navigation Alpha (box) */
+
+
+
+
+
+.box             { width:100% !important; margin-bottom:30px !important;height:100% ;}
+
+
+.box h2          {text-align:right;color:#000000 }
+
+
+.box-top         { background:transparent url(futurama_topbotcenter.gif) repeat-x scroll top left; }
+
+
+.box-left        { background:transparent url(left.gif) repeat-y scroll top left; }
+
+
+.box-right       { /* image right.gif manquante : à remettre ici si retrouvée */ }
+
+
+.box-bottom      { background:transparent url(botcenter-1.gif) repeat-x scroll bottom left; }
+
+
+.box-topLeft     { background:transparent url(futurama_bottopl.gif) no-repeat scroll top left; }
+
+
+.box-topRight    { background:transparent url(futurama_bottopr.gif) no-repeat scroll top right; }
+
+
+.box-bottomLeft  { background:transparent url(bottopl.gif) no-repeat scroll bottom left; }
+
+
+.box-bottomRight { background:url(botr.gif) no-repeat scroll bottom right; padding:3px !important; }
+
+
+.box-content     { overflow:auto; padding:0px 10px 15px 5px !important; color: #3366CC;}
+
+
+.box-content p   { margin:5px 0px 5px 15px !important; padding:0px;color:#3366CC; }
+
+
+.box-content ul  { margin:5px 0px 5px 15px !important; padding:0px; }
+
+
+.box-content li  { list-style:disc; color:#3366CC; margin:5px !important; padding:0px; }
+
+
+
+
+
+/* Données CSS des fichiers Alpha */
+
+
+
+
+
+.article    { margin-top:10px !important; padding:8px 8px 18px 8px !important; color:#3366CC;background-image:url(fondart.jpg);border-left:1px solid blue;border-right:1px solid blue;border-bottom:1px solid blue;border-top:1px solid blue;}
+
+
+.article p  { padding:20px 10px 10px 10px !important; margin:0px;color:#3366CC;background:#000}
+
+
+.article img     { border:2px solid blue;}
+
+
+.Date 	{ display:none;}
+
+
+.Option { border:1px solid #3366CC; width:100%; text-align:center; font-size:100%;color:#3366CC;background:#000;}
+
+
+.categorieArticle {} 
+
+
+.categorieArticle a {text-transform:lowercase;}
+
+
+.barreHautArticle {display:none; }
+
+
+.listArticles { margin-top:0px; margin-bottom:10px; border:1px solid #3366CC;  background-color:#000000;color:#3366CC}
+
+
+.resumeArticle { background-color:#000000; border-top:1px solid #3366CC;color:#3366CC}
+
+
+
+
+
+.titreArticle{text-decoration:none;display:none}
+
+
+.titreArticle:hover {text-decoration:none;}
+
+
+
+
+
+#articleSeul {} 
+
+
+.GcheTexte{float:left; margin:3px;}
+
+
+.DrteTexte{float:right; margin:3px; }
+
+
+.CtreTexte{margin:3px auto; display:block;}
+
+
+.hitcitation {font-style:italic;text-align:justify;padding:5px 20px;background-color:#eee;}
+
+
+.hitencart {border:1px solid black;text-align:justify;font-weight:bold;margin:5px 0px;padding:5px 5px;}
+
+
+.hitimportant {font-weight:bold;color:red;font-weight:bold;font-size:120%;}
+
+
+.hitperso1 {font-style:italic;}
+
+
+.hitperso2 {font-weight:bold;}
+
+
+
+
+
+.graphe {
+
+
+     position: relative; /* IE hack */
+
+
+     width: 200px;
+
+
+     border: 2px solid #3366CC;
+
+
+     padding: 2px;
+
+
+     margin: 0 auto;
+
+
+}
+
+
+
+
+
+.graphe .barre {
+
+
+     display: block;
+
+
+     position: relative;
+
+
+     background: #000;
+
+
+     border-left:1px solid #3366CC;
+
+
+     border-right:3px solid #3366CC;
+
+
+     border-top:1px solid #3366CC;
+
+
+     border-bottom:1px solid #3366CC;
+
+
+     text-align: center;
+
+
+     color: #3366CC;
+
+
+     height: 2em;
+
+
+     line-height: 2em;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Données CSS des messages Terriens Alpha (comments) */
+
+
+
+
+
+.h2commentMessage {color:#3366CC;}
+
+
+.comment    {  }
+
+
+.comment hr {  }
+
+
+.linkcomment {font-size:150%; color:#3366CC;}
+
+
+
+
+
+.commentMessage  { padding:5px; border:1px solid #0099FF;background-image:url(30.png); margin:0px;color:#0099FF;font-size:110%;text-align:center;}
+
+
+.commentOption   {text-align:center;font-size:110%;color:#3366CC; margin-bottom:10px;background:#000;}
+
+
+
+
+
+#formComment label { width:70px; }
+
+
+#formComment input { }
+
+
+#formComment textarea{ }
+
+
+
+
+
+
+
+
+
+
+
+/* Données CSS des Trackbacks Alpha (Trackbacks) */
+
+
+
+
+
+#addTrackback { border:1px dotted #999999; padding:5px;}
+
+
+.affTrackback { padding:5px; border:1px dotted #999999;  margin-bottom:10px;}
+
+
+.affTrackback h2 {}
+
+
+.linkTrackback {font-size:130%; }
+
+
+.h2Trackback {color:#3366CC;}
+
+
+
+
+
+
+
+
+ 
+
+
+/* Données CSS diverses Alpha à ne pas modifier */
+
+
+
+
+
+.cleaner {clear:both;}
+
+
+
+
+
+
+
+
+/* Données CSS du menu Alpha (Clic droit beta) */
+
+
+
+
+
+#menuClicDroit {position:absolute;top:0px;left:0px;z-index:500;visibility:hidden;background-image:url(30.png);border:2px solid blue;padding:3px;}
+
+
+#menuClicDroit li { list-style-type:disc;color:blue; margin:0px; padding:0px}
+
+
+#menuClicDroit ul{margin:0px;padding:0px}
+
+
+
+
+
+/* Données CSS du menu deroulant Alpha (Archiveur) */
+
+
+
+
+
+#menuDeroulant
+
+
+{
+
+
+ width: 644px;
+
+
+ list-style-type: none;
+
+
+ margin: 0;
+
+
+ padding: 0;
+
+
+ border: 0; 
+
+
+ background:#000;
+
+
+ color:#3366CC;display: block;
+
+
+}
+
+
+#menuDeroulant li
+
+
+{
+
+
+ width:150px;
+
+
+ float: left;
+
+
+ margin: 0;
+
+
+ padding: 0;
+
+
+ border: 0;
+
+
+ background:#000;
+
+
+ color:#3366CC;
+
+
+ display: block;
+
+
+}
+
+
+#menuDeroulant li:hover > .sousMenu { display: block; }
+
+
+
+
+
+#menuDeroulant .sousMenu
+
+
+{
+
+
+ list-style-type: none;
+
+
+ margin: 0;
+
+
+ padding: 0;
+
+
+ border: 0;
+
+
+ display:none;
+
+
+ color:#3366CC;
+
+
+ border:1px solid #36c;
+
+
+}
+
+
+#menuDeroulant .sousMenu li
+
+
+{
+
+
+ float: none;
+
+
+ margin: 0;
+
+
+ padding: 0;
+
+
+ border: 0;
+
+
+ width: 149px;
+
+
+ border:1px solid #36c;
+
+
+ color:#3366CC;display: block;
+
+
+}
+
+
+
+
+
+
+
+
+#menuDeroulant li a:link, #menuDeroulant li a:visited
+
+
+{
+
+
+ height: auto;
+
+
+ color: #3366CC;
+
+
+ margin: 0;
+
+
+ padding: 4px 8px;
+
+
+ border: 1px solid #3366CC;
+
+
+ text-decoration: none;display: block;
+
+
+}
+
+
+#menuDeroulant li a:hover { background-color: #3366CC; color:#000;display: block;}
+
+
+#menuDeroulant li a:active { }
+
+
+
+
+
+#menuDeroulant .sousMenu li a:link,
+
+
+#menuDeroulant .sousMenu li a:visited
+
+
+{
+
+
+ color: #3366CC;
+
+
+ margin: 0;
+
+
+ border: 0;
+
+
+ text-decoration: none;
+
+
+ background: transparent url("30.png") repeat;display: block;
+
+
+}
+
+
+#menuDeroulant .sousMenu li a:hover
+
+
+{
+
+
+ background-image: none;
+
+
+ background-color: #3366CC;
+
+
+ color:#000;display: block;
+
+
+}
+
+
+
+
+
+#imgcode {
+
+
+ border:1px double blue;
+
+
+ position:relative;
+
+
+ top:20;
+
+
+ left:10;
+
+
+}
+
+/* ---- Ajouts pour le HTML5 nettoyé ---- */
+#MainTab { border-collapse: collapse; border-spacing: 0; }
+img { max-width: 100%; height: auto; }
+.grand { font-size: 24px; text-align: center; }
+.contenuArticle p { padding: 0 0 10px 0 !important; background: none; }
+#footer .defilant { overflow: hidden; white-space: nowrap; color: #3366CC; font-family: Verdana, sans-serif; }
+#footer .defilant span { display: inline-block; padding-left: 100%; animation: defile 25s linear infinite; }
+#footer .defilant:hover span { animation-play-state: paused; }
+@keyframes defile { to { transform: translateX(-100%); } }
