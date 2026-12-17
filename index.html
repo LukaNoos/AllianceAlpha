@@ -1,128 +1,134 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alliance alpha</title>
-<meta name="description" content="L'alliance alpha à établit 2 base : Alpha-Arcon 7 et Alpha-Septra 1... Venez visiter la page internet de cette alliance.">
-<link rel="stylesheet" href="df216b_common_old.css">
-<link rel="stylesheet" href="cba734_custom.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>A.A.:: - ALLIANCE ALPHA - Accès Restreint ::.A.A</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #000000;
+      background-image: 
+        radial-gradient(rgba(0, 0, 179, 0.25) 1px, transparent 0),
+        radial-gradient(rgba(0, 0, 179, 0.15) 1px, #000000 0);
+      background-size: 16px 16px;
+      background-position: 0 0, 8px 8px;
+      color: #0000b3;
+      font-family: "Courier New", Courier, monospace;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .terminal-box {
+      text-align: center;
+      width: 90%;
+      max-width: 520px;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: bold;
+      letter-spacing: 0.18em;
+      margin-bottom: 24px;
+      color: #1a1aff; 
+      text-shadow: 
+        0 0 6px #0000b3,
+        0 0 14px #0000b3,
+        0 0 28px #0000b3;
+    }
+
+    .input-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    input[type="password"] {
+      width: 100%;
+      padding: 16px 20px;
+      font-size: 1.4rem;
+      font-family: "Courier New", Courier, monospace;
+      letter-spacing: 0.25em;
+      text-align: center;
+      color: #4d4dff;
+      background: rgba(0, 0, 20, 0.75);
+      border: 3px solid #0000b3;
+      border-radius: 6px;
+      outline: none;
+      box-shadow: 
+        0 0 10px #0000b3,
+        inset 0 0 10px #0000b3;
+      transition: box-shadow 0.2s ease;
+    }
+
+    input[type="password"]:focus {
+      box-shadow: 
+        0 0 18px #0000b3,
+        0 0 30px #0000b3,
+        inset 0 0 14px #0000b3;
+    }
+
+    #erreur {
+      margin-top: 16px;
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      color: #ff2a2a;
+      text-shadow: 0 0 8px #ff0000;
+      min-height: 1.2em;
+    }
+
+    @keyframes secousse {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-8px); }
+      75% { transform: translateX(8px); }
+    }
+    .erreur-anim { animation: secousse 0.25s ease-in-out 2; }
+  </style>
 </head>
 <body>
-<div id="main1">
-<table id="MainTab">
-<tr><td colspan="3">
-  <header id="top">
-    <h1><a href="index.html"><img class="CtreTexte" src="images/bannalpha2.png" alt="Alliance Alpha"></a></h1>
-  </header>
-</td></tr>
-<tr>
-<td>
-  <aside id="leftnav">
-  <div class="box" id="LeftPart">
-  <div class="box-top"><div class="box-right"><div class="box-bottom"><div class="box-left">
-  <div class="box-topLeft"><div class="box-topRight"><div class="box-bottomLeft"><div class="box-bottomRight">
-  <div class="box-content">
-    <p><a href="index.html"><img src="images/avatar.png" alt="Avatar de l'alliance Alpha"></a></p>
-    <p><strong>Identifiants :</strong> Razort et Nemesis</p>
-    <p><strong>Description :</strong><br>
-    L'alliance alpha à établit 2 base : Alpha-Xenon 7 et Alpha-Septra 1...Venez visiter la page internet de cette alliance.</p>
 
-    <h3>Infos Terre :</h3>
-    <ul>
-      <li>Eau : 80%</li>
-      <li>Roches : 15%</li>
-      <li>Faune-Flore : 5%</li>
-      <li>Température moyenne : -60°C (Nord) -60°C (Sud) 30°C (Equateur).</li>
-      <li>Habitants : Térriens et animaux divers...(6.000.000.000 environ de Térriens)</li>
-      <li>Pollution : 40%</li>
-    </ul>
-
-    <h3>Infos Septra 2 :</h3>
-    <p>(Planète sphérique)</p>
-    <ul>
-      <li>Eau : 3%</li>
-      <li>Roches : 80%</li>
-      <li>Température moyenne : 40°C</li>
-      <li>Habitants : Aucun depuis la colonnisation.</li>
-      <li>Pollution : 5%</li>
-      <li>Emplacement de la base : Secteur Ouest-SudOuest</li>
-    </ul>
-
-    <h3>Infos Xenon 8 :</h3>
-    <p>(Astéroïde creux)</p>
-    <ul>
-      <li>Eau : 5%</li>
-      <li>Roches : 95%</li>
-      <li>Température moyenne : 15°C</li>
-      <li>Habitants : Arconniques (En surface)</li>
-      <li>Pollution : 1%</li>
-      <li>Emplacement de la base : Intèrieur de l'astéroïde.</li>
-    </ul>
-  </div>
-  </div></div></div></div>
-  </div></div></div></div>
-  </div>
-  </aside>
-</td>
-<td>
-  <main id="content">
-  <div class="article" id="articleAccueil">
-    <h2>.:: Acceuil ::.</h2>
-    <div class="contenuArticle">
-      <p class="grand">.::¨::. ACCEUIL ALPHA .::¨::.</p>
-
-      <p>Bienvenue sur la page Internet Terrienne de l'alliance alpha. Vous trouverez ici les fiches technique des différents vaisseaux, technologies, unitées terrestres, base...etc. Pour naviguer dans les pages utilisez le premier module à droite, le nombre de fichiers est indiqué à côté des catégories, vous pouvez aussi utiliser les boutons libre en haut,le 2eme module de droite indique le nombre de Terriens qui visitent cette page. Voici la présentation de la galaxie de l'alliance alpha :</p>
-
-      <img class="CtreTexte" src="images/galaxiexenus.jpg" alt="La galaxie Xénus">
-
-      <p>La galaxie Xénus est la galaxie dans laquelle l'alliance alpha a établit ses 2 bases. Cette galaxie à une forme d'un triangle Terrien et un de l'anti-matiere est présente au milieu de la galaxie sur un rayon de plus de 8 000 années lumières de kilometres. Voici les caractéristiques de cette galaxie :</p>
-
-      <p>(Valeurs Terriennes)<br>
-      Nom : Xénus<br>
-      Localité : Ouest de <em>La voie lacté</em> nord de <em>Orion</em> et nord de <em>Syllamide</em>.<br>
-      Taille : 43 000 000 000 d'année lumières de kilometres.<br>
-      Nombre de planètes : ~ 500 000 000 000 milliard dont 3 000 000 habitées.</p>
-
-      <p><strong>.:: Infos Septra 1 ::.</strong> Parasite P56 recouvert à 82% de phazon liquéfié, aucuns signe de rejet détectés...</p>
-      <div class="graphe"><strong class="barre" style="width: 82%;">82%</strong></div>
-      <p>Engard 18 reconstruit, accueil 2 vaisseaux de débarquement, SerpentSD et ScarabéSD.</p>
-
-      <p><strong>.:: Infos Arcon 7 ::.</strong> Parasite contrôlé grace à un antidote, invasion stopé. Nouveau chasseur crée.</p>
-      <div class="clear"></div>
+  <div class="terminal-box" id="box">
+    <h1>ENTER PASSWORD</h1>
+    <div class="input-wrapper">
+      <input type="password" id="mdp" autofocus autocomplete="off" aria-label="ENTRER MDP">
     </div>
+    <p id="erreur"></p>
   </div>
-  </main>
-</td>
-<td>
-  <nav id="rightnav">
-  <div class="box" id="RightPart">
-  <div class="box-top"><div class="box-right"><div class="box-bottom"><div class="box-left">
-  <div class="box-topLeft"><div class="box-topRight"><div class="box-bottomLeft"><div class="box-bottomRight">
-  <div class="box-content">
-    <p>Menu catégories :</p>
-    <ul>
-      <li><a href="article-3194364.html">Menu Xenon 8.</a></li>
-      <li><a href="article-2834815.html">Menu Septra 2 (archiveur).</a></li>
-      <li><a href="article-3661914.html">Menu Ennemis.</a></li>
-      <li><a href="article-3693083.html">Menu Alliés.</a></li>
-      <li><a href="article-3703989.html">Menu Autre.</a></li>
-    </ul>
-  </div>
-  </div></div></div></div>
-  </div></div></div></div>
-  </div>
-  </nav>
-</td>
-</tr>
-<tr><td colspan="3">
-  <div class="clear"></div>
-  <footer id="footer">
-    <p class="defilant"><span>&gt;&gt;&gt; BIENVENUE SUR LA PAGE INTERNET TERRIENNE DE LALLIANCE ALPHA &lt;&lt;&lt;</span></p>
-    <p class="alignC"><a href="#top">Retour en haut</a></p>
-  </footer>
-</td></tr>
-</table>
-</div>
+
+  <script>
+    const MOT_DE_PASSE = "BITE"; 
+    const input = document.getElementById("mdp");
+    const erreur = document.getElementById("erreur");
+    const box = document.getElementById("box");
+
+    input.addEventListener("keydown", async (e) => {
+      if (e.key === "Enter") {
+        if (input.value === MOT_DE_PASSE) {
+          erreur.textContent = "";
+          try {
+            // Charge tout le contenu (head + body + scripts) de carte.html
+            const reponse = await fetch("carte.html");
+            const htmlComplet = await reponse.text();
+            document.open();
+            document.write(htmlComplet);
+            document.close();
+          } catch (err) {
+            erreur.textContent = "ERREUR DE CHARGEMENT";
+          }
+        } else {
+          erreur.textContent = "ACCES REFUSE";
+          input.value = "";
+          box.classList.remove("erreur-anim");
+          void box.offsetWidth; // relance l'animation
+          box.classList.add("erreur-anim");
+        }
+      }
+    });
+  </script>
+
 </body>
 </html>
